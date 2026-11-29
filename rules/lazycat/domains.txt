@@ -1,3 +1,4 @@
+abema.tv
 abuseipdb.com
 aiv-cdn.net
 aiv-delivery.net
@@ -81,6 +82,8 @@ ehgt.org
 fast.com
 geoip.com
 gitlab.com
+googleapis.com
+gstatic.com
 hammerandchisel.ssl.zendesk.com
 hath.network
 hbo.com
@@ -130,6 +133,9 @@ kick.com
 linux.do
 max.com
 maxmind.com
+melonbooks.co.jp
+microsoft.com
+microsoftonline.com
 minsoku.net
 musical.ly
 myip.com
@@ -162,6 +168,7 @@ rakuten.co.jp
 renta.papy.co.jp
 scamalytics.com
 scdn.co
+sheerid.com
 simg.jp
 skyperfectv.co.jp
 socdm.com
