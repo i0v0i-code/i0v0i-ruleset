@@ -1,5 +1,6 @@
 abema.tv
 abuseipdb.com
+accounts.google.com
 aiv-cdn.net
 aiv-delivery.net
 amazon.co.jp
@@ -143,6 +144,7 @@ melonbooks.co.jp
 microsoft.com
 microsoftonline.com
 minsoku.net
+muse.com
 musical.ly
 myip.com
 netflix.com
@@ -206,6 +208,7 @@ twitch.tv
 twitchcdn.net
 tx.me
 usercontent.dev
+v2ex.com
 videodelivery.net
 vrv.co
 whatismyip.com

@@ -1,5 +1,6 @@
 DOMAIN-SUFFIX,abema.tv
 DOMAIN-SUFFIX,abuseipdb.com
+DOMAIN-SUFFIX,accounts.google.com
 DOMAIN-SUFFIX,aiv-cdn.net
 DOMAIN-SUFFIX,aiv-delivery.net
 DOMAIN-SUFFIX,amazon.co.jp
@@ -143,6 +144,7 @@ DOMAIN-SUFFIX,melonbooks.co.jp
 DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,minsoku.net
+DOMAIN-SUFFIX,muse.com
 DOMAIN-SUFFIX,musical.ly
 DOMAIN-SUFFIX,myip.com
 DOMAIN-SUFFIX,netflix.com
@@ -206,6 +208,7 @@ DOMAIN-SUFFIX,twitch.tv
 DOMAIN-SUFFIX,twitchcdn.net
 DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,usercontent.dev
+DOMAIN-SUFFIX,v2ex.com
 DOMAIN-SUFFIX,videodelivery.net
 DOMAIN-SUFFIX,vrv.co
 DOMAIN-SUFFIX,whatismyip.com
