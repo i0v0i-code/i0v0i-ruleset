@@ -104,6 +104,7 @@ ifconfig.co
 ifconfig.me
 imagedelivery.net
 ip-api.com
+ip.me
 ip.net.coffee
 ip.sb
 ip.skk.moe

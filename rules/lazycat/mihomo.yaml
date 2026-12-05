@@ -105,6 +105,7 @@ payload:
   - 'DOMAIN-SUFFIX,ifconfig.me'
   - 'DOMAIN-SUFFIX,imagedelivery.net'
   - 'DOMAIN-SUFFIX,ip-api.com'
+  - 'DOMAIN-SUFFIX,ip.me'
   - 'DOMAIN-SUFFIX,ip.net.coffee'
   - 'DOMAIN-SUFFIX,ip.sb'
   - 'DOMAIN-SUFFIX,ip.skk.moe'
