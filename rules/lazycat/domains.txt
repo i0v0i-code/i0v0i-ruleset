@@ -80,6 +80,7 @@ dmm.com
 dnsleaktest.com
 dssott.com
 ehgt.org
+families.google.com
 fast.com
 geoip.com
 gitlab.com
@@ -98,6 +99,7 @@ hulu.com
 huluim.com
 hulustream.com
 ibytedtos.com
+ibyteimg.com
 icanhazip.com
 ident.me
 ifconfig.co
@@ -139,6 +141,7 @@ ipwhois.io
 jtvnw.net
 kick.com
 linux.do
+mail.google.com
 max.com
 maxmind.com
 melonbooks.co.jp
@@ -147,6 +150,7 @@ microsoftonline.com
 minsoku.net
 muse.com
 musical.ly
+myaccount.google.com
 myip.com
 netflix.com
 netflix.net
@@ -164,11 +168,14 @@ nicovideo.jp
 nimg.jp
 nodeseek.com
 ntv.co.jp
+one.google.com
+p16-tiktokcdn-com.akamaized.net
 pages.dev
 paramountplus.com
 peacocktv.com
 peacocktv.net
 ping0.cc
+pitaya-clientai.com
 pokedora.com
 pplusstatic.com
 primevideo.com
