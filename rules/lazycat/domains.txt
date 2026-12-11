@@ -1,4 +1,6 @@
+abema-tv.com
 abema.tv
+abematv.akamaized.net
 abuseipdb.com
 accounts.google.com
 aiv-cdn.net
@@ -78,6 +80,7 @@ dmit.io
 dmm.co.jp
 dmm.com
 dnsleaktest.com
+ds-linear-abematv.akamaized.net
 dssott.com
 ehgt.org
 families.google.com
@@ -88,6 +91,8 @@ googleapis.com
 gstatic.com
 hammerandchisel.ssl.zendesk.com
 hath.network
+hayabusa.io
+hayabusa.media
 hbo.com
 hbomax.com
 hbomaxcdn.com
@@ -141,10 +146,13 @@ ipwhois.io
 jtvnw.net
 kick.com
 linux.do
+llamameta.net
 mail.google.com
 max.com
 maxmind.com
 melonbooks.co.jp
+meta-ohttp-config-prod.fastly-edge.com
+meta-ohttp-relay-prod.fastly-edge.com
 microsoft.com
 microsoftonline.com
 minsoku.net
@@ -218,6 +226,7 @@ tx.me
 usercontent.dev
 v2ex.com
 videodelivery.net
+vod-abematv.akamaized.net
 vrv.co
 whatismyip.com
 whatismyipaddress.com

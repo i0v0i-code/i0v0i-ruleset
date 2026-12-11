@@ -1,4 +1,6 @@
+DOMAIN-SUFFIX,abema-tv.com
 DOMAIN-SUFFIX,abema.tv
+DOMAIN-SUFFIX,abematv.akamaized.net
 DOMAIN-SUFFIX,abuseipdb.com
 DOMAIN-SUFFIX,accounts.google.com
 DOMAIN-SUFFIX,aiv-cdn.net
@@ -78,6 +80,7 @@ DOMAIN-SUFFIX,dmit.io
 DOMAIN-SUFFIX,dmm.co.jp
 DOMAIN-SUFFIX,dmm.com
 DOMAIN-SUFFIX,dnsleaktest.com
+DOMAIN-SUFFIX,ds-linear-abematv.akamaized.net
 DOMAIN-SUFFIX,dssott.com
 DOMAIN-SUFFIX,ehgt.org
 DOMAIN-SUFFIX,families.google.com
@@ -88,6 +91,8 @@ DOMAIN-SUFFIX,googleapis.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,hammerandchisel.ssl.zendesk.com
 DOMAIN-SUFFIX,hath.network
+DOMAIN-SUFFIX,hayabusa.io
+DOMAIN-SUFFIX,hayabusa.media
 DOMAIN-SUFFIX,hbo.com
 DOMAIN-SUFFIX,hbomax.com
 DOMAIN-SUFFIX,hbomaxcdn.com
@@ -141,10 +146,13 @@ DOMAIN-SUFFIX,ipwhois.io
 DOMAIN-SUFFIX,jtvnw.net
 DOMAIN-SUFFIX,kick.com
 DOMAIN-SUFFIX,linux.do
+DOMAIN-SUFFIX,llamameta.net
 DOMAIN-SUFFIX,mail.google.com
 DOMAIN-SUFFIX,max.com
 DOMAIN-SUFFIX,maxmind.com
 DOMAIN-SUFFIX,melonbooks.co.jp
+DOMAIN-SUFFIX,meta-ohttp-config-prod.fastly-edge.com
+DOMAIN-SUFFIX,meta-ohttp-relay-prod.fastly-edge.com
 DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,minsoku.net
@@ -218,6 +226,7 @@ DOMAIN-SUFFIX,tx.me
 DOMAIN-SUFFIX,usercontent.dev
 DOMAIN-SUFFIX,v2ex.com
 DOMAIN-SUFFIX,videodelivery.net
+DOMAIN-SUFFIX,vod-abematv.akamaized.net
 DOMAIN-SUFFIX,vrv.co
 DOMAIN-SUFFIX,whatismyip.com
 DOMAIN-SUFFIX,whatismyipaddress.com
