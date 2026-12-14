@@ -83,6 +83,8 @@ DOMAIN-SUFFIX,dnsleaktest.com
 DOMAIN-SUFFIX,ds-linear-abematv.akamaized.net
 DOMAIN-SUFFIX,dssott.com
 DOMAIN-SUFFIX,ehgt.org
+DOMAIN-SUFFIX,epicgames.com
+DOMAIN-SUFFIX,epicgames.dev
 DOMAIN-SUFFIX,families.google.com
 DOMAIN-SUFFIX,fast.com
 DOMAIN-SUFFIX,geoip.com
@@ -97,6 +99,7 @@ DOMAIN-SUFFIX,hbo.com
 DOMAIN-SUFFIX,hbomax.com
 DOMAIN-SUFFIX,hbomaxcdn.com
 DOMAIN-SUFFIX,hbonow.com
+DOMAIN-SUFFIX,hcaptcha.com
 DOMAIN-SUFFIX,hentaiathome.net
 DOMAIN-SUFFIX,hentaiverse.org
 DOMAIN-SUFFIX,hostdzire.com

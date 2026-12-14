@@ -83,6 +83,8 @@ dnsleaktest.com
 ds-linear-abematv.akamaized.net
 dssott.com
 ehgt.org
+epicgames.com
+epicgames.dev
 families.google.com
 fast.com
 geoip.com
@@ -97,6 +99,7 @@ hbo.com
 hbomax.com
 hbomaxcdn.com
 hbonow.com
+hcaptcha.com
 hentaiathome.net
 hentaiverse.org
 hostdzire.com
