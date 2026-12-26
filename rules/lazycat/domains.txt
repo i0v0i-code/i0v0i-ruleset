@@ -4,6 +4,7 @@ abema.tv
 abematv.akamaized.net
 abuseipdb.com
 accounts.google.com
+af3.com
 aiv-cdn.net
 aiv-delivery.net
 amazon.co.jp
@@ -76,6 +77,7 @@ discordsays.com
 discordstatus.com
 disney-plus.net
 disneyplus.com
+dlsite.com
 dmc.nico
 dmit.io
 dmm.co.jp
