@@ -121,6 +121,7 @@ ip.me
 ip.net.coffee
 ip.sb
 ip.skk.moe
+ip.wkai.me
 ip138.com
 ip2location.com
 ip2location.io
